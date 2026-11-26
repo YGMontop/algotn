@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f1115" />
+    <meta name="description" content="AlgoTN — entraînement algorithmique pour la 3ème année Sciences de l'Informatique (Tunisie). Python, NumPy et pseudo-code, 100 % hors ligne." />
+    <title>AlgoTN — Entraînement 3ème Informatique</title>
+    <script>
+      // apply the saved theme before first paint (no flash)
+      try {
+        var s = JSON.parse(localStorage.getItem('algotn:v1') || '{}');
+        var t = (s.settings && s.settings.theme) || 'dark';
+        if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'dark'; }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
